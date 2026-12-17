@@ -1,0 +1,118 @@
+/* Loaded only inside hnv-shell; protected routes retain their complete original document. */
+[hidden]{display:none!important}.hnv-gallery-main{aspect-ratio:1;background:#f6f7f9;border:1px solid var(--line);padding:30px;display:grid;place-items:center}.hnv-gallery-main img{width:100%;height:100%;object-fit:contain;max-height:560px}.hnv-thumbnails{display:flex;gap:12px;margin-top:16px;overflow:auto}.hnv-thumbnails button{width:86px;min-width:86px;height:86px;border:1px solid var(--line);padding:6px}.hnv-thumbnails button[aria-pressed=true]{border:2px solid var(--blue)}.hnv-thumbnails img{width:100%;height:100%;object-fit:contain}.hnv-specs{width:100%;border-collapse:collapse;margin:22px 0;font-size:14px}.hnv-specs caption{text-align:left;font-weight:600;margin-bottom:12px}.hnv-specs th,.hnv-specs td{border-bottom:1px solid var(--line);padding:12px;text-align:left}.hnv-specs th{background:var(--paper);width:40%}.hnv-variant-label{display:grid;gap:8px;margin:20px 0}.hnv-variant-label select{width:100%;padding:12px;border:1px solid var(--line);background:white}.hnv-description{padding-top:24px;max-width:950px}.hnv-description img{max-width:100%;height:auto}.hnv-description table{max-width:100%;border-collapse:collapse}.hnv-description td{padding:10px;border:1px solid var(--line)}.hnv-description p{margin-bottom:14px}.hnv-site .consultation-form form{width:100%}.hnv-site .consultation-form input,.hnv-site .consultation-form textarea{background:white}.hnv-site .consultation-actions p{font-size:14px;color:var(--muted)}.hnv-site .detail-actions .hnq-qty{min-width:135px}.hnv-site .detail-actions .button{flex:1}.hnv-site .hnq-card__soldout{display:none}.hnv-review-notice{background:#eaf0fb;color:#272d6d;padding:12px 20px;text-align:center;font:14px/1.5 'Be Vietnam Pro',sans-serif}.hnv-review-notice a{text-decoration:underline}.hnv-site .product-card-bottom>a{font-size:14px}.hnv-site .detail-promises{flex-wrap:wrap}.hnv-site .site-header nav.nav-open{display:flex}
+@media(max-width:760px){.hnv-gallery-main{padding:20px}.hnv-site .detail-copy h1{overflow-wrap:anywhere}.hnv-site .consultation-actions{flex-wrap:wrap}.hnv-site .consultation-actions .button{width:100%}.hnv-site .detail-actions{flex-wrap:wrap}.hnv-site .detail-actions>.button{flex-basis:100%}.hnv-specs td{overflow-wrap:anywhere}}
+.hnv-site .product-detail-grid>*{min-width:0}.hnv-site .consultation-actions{grid-template-columns:1fr}.hnv-site .consultation-actions .button{width:100%}
+.hnv-site .gallery-stage{padding:25px;background:white}.hnv-site .gallery-arrow{font-size:28px}.hnv-site .gallery-expand{font-size:23px}.hnv-site .lightbox-close{font-size:28px}.hnv-site .lightbox-controls button{font-size:25px}.hnv-site .detail-copy [data-hnv-spec-variant]{min-width:0}.hnv-site .gallery-thumbnails{grid-template-columns:repeat(4,minmax(0,1fr))}
+/* The editable table is sourced from the marked block in the CMS description. */
+.hnv-cms-specs table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.8;text-align:left;margin-top:25px;table-layout:fixed}.hnv-cms-specs caption{text-align:left;color:var(--navy);font-weight:600;font-size:14px;line-height:1.5;padding-bottom:10px}.hnv-cms-specs th,.hnv-cms-specs td{padding:10px 12px;vertical-align:top;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.hnv-cms-specs th{width:40%;font-weight:500;color:var(--navy)}.hnv-cms-specs td{color:var(--muted)}.hnv-cms-specs tr:nth-child(odd){background:var(--pale)}
+/* 25/11/2026: quotation cards match the supplied reference; remove diagonal arrows on the new pages. */
+.hnv-site .lucide-arrow-up-right{display:none!important}
+.hnv-site .product-grid .hnq-card{min-width:0}
+.hnv-site .product-grid .hnq-card__title{height:72px}
+.hnv-site .product-grid .hnq-card__actions .hnq-btn{min-width:0;flex:1;padding:0 8px;font-size:12px;white-space:normal;line-height:1.4}
+.hnv-site .brand-strip .container>a:last-child:after{content:'Xem thương hiệu';font-size:14px;white-space:nowrap}
+@media(max-width:700px){.hnv-site .logo-link{width:160px;flex-shrink:1}.hnv-site .header-quote:after{content:'Báo giá';font-size:14px;white-space:nowrap}.hnv-site .header-quote{padding:12px 10px}}
+@media(max-width:600px){.hnv-site .product-grid .hnq-card__body{padding:16px 12px}.hnv-site .product-grid .hnq-card__actions{flex-direction:column;flex-wrap:nowrap;gap:8px}.hnv-site .product-grid .hnq-card__actions .hnq-qty{width:100%}.hnv-site .product-grid .hnq-card__actions .hnq-btn{flex:none;width:100%;height:46px;font-size:14px}}
+
+#san-pham-duoc-quan-tam{scroll-margin-top:100px}
+/* Header product menu: live links come from the selected Haravan linklist. */
+.hnv-products-trigger{display:flex;align-items:center;gap:8px;padding:12px 0;min-height:44px;font:inherit;font-weight:600;color:var(--navy);cursor:pointer}.hnv-products-trigger[aria-expanded=true]{color:var(--blue)}.hnv-products-trigger[aria-expanded=true]>svg{transform:rotate(180deg)}.hnv-products-trigger:focus-visible,.hnv-product-menu :is(a,summary):focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.hnv-product-menu{position:absolute;top:100%;left:0;width:100%;max-height:calc(100dvh - 130px);overflow:auto;background:white;border-top:1px solid var(--line);border-bottom:1px solid var(--line);box-shadow:0 18px 30px #17204412;z-index:32}
+.hnv-menu-layout{display:grid;grid-template-columns:1fr 3fr;gap:50px;padding-top:30px;padding-bottom:35px}.hnv-menu-intro .eyebrow{font-size:14px;margin-bottom:16px}.hnv-menu-intro h2{font-size:27px;line-height:1.45;margin-bottom:22px}.hnv-site .hnv-menu-intro>a{display:inline-flex;padding:0 0 8px;font-size:15px}
+.hnv-menu-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 24px;align-items:start;min-width:0}.hnv-menu-group{min-width:0;border-bottom:1px solid var(--line)}.hnv-menu-group>summary,.hnv-site .hnv-menu-direct{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 0;font-size:15px;line-height:1.6;color:var(--navy);list-style:none;cursor:pointer}.hnv-menu-group>summary::-webkit-details-marker{display:none}.hnv-menu-group[open]>summary{color:var(--blue);font-weight:600}.hnv-menu-group[open]>summary>svg{transform:rotate(180deg)}.hnv-menu-children{border-left:2px solid var(--line);padding:0 0 8px 12px;margin-bottom:10px}.hnv-site .hnv-menu-children>a{display:block;padding:8px 10px;font-size:14px;line-height:1.6;color:var(--muted)}.hnv-site .hnv-menu-children>a:hover,.hnv-site .hnv-menu-direct:hover{color:var(--blue);background:var(--pale)}
+@media(max-width:1100px){.hnv-site .products-nav{width:100%}.hnv-site .hnv-products-trigger{width:100%;justify-content:space-between}.hnv-site .site-header nav.nav-open{max-height:calc(100dvh - 90px);overflow:auto;align-items:stretch}.hnv-product-menu{position:static;max-height:none;overflow:visible;box-shadow:none;border:0}.hnv-menu-layout{display:block;width:100%;padding:4px 0 16px}.hnv-menu-intro .eyebrow,.hnv-menu-intro h2{display:none}.hnv-menu-intro{margin-bottom:10px}.hnv-menu-groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}}
+@media(max-width:680px){.hnv-menu-groups{grid-template-columns:1fr}.hnv-menu-group>summary,.hnv-site .hnv-menu-direct{font-size:15px;padding:12px 0}}
+/* Keep the compact footer Zalo control aligned with the demo without a diagonal icon. */
+.hnv-site .compact-footer .zalo-button{white-space:nowrap}
+.hnv-site .compact-footer .zalo-button>svg:first-child{display:block}
+
+.hnv-site .category-image img[src*="hnv-industrial-valves-v1"],.hnv-site .category-image img[src*="hnv-welding-supplies-v1"]{object-fit:contain;background:#e9edf1}
+
+.hnv-site .hnv-search-trigger{width:44px;height:44px;padding:10px;flex-shrink:0}.hnv-site .hnv-search-trigger>svg{width:24px;height:24px;display:block}.hnv-site .logo-link{min-width:0}
+
+/* Use the same rows for direct category links and expandable category labels. */
+.hnv-site .site-header .hnv-menu-groups { align-items: stretch; }
+.hnv-site .site-header .hnv-menu-groups > .hnv-menu-direct,
+.hnv-site .site-header .hnv-menu-groups > .hnv-menu-group > summary {
+  min-height: 78px; padding: 14px 0; margin: 0; font-size: 15px; line-height: 24px;
+  font-weight: 500; display: flex; align-items: center; gap: 12px;
+}
+.hnv-site .site-header .hnv-menu-groups > .hnv-menu-direct { align-self: stretch; min-height: 79px; }
+@media (max-width: 1100px) {
+  .hnv-site .site-header .hnv-menu-groups > .hnv-menu-direct,
+  .hnv-site .site-header .hnv-menu-groups > .hnv-menu-group > summary { min-height: 64px; padding: 12px 0; }
+}
+
+@media (max-width:1100px) { .hnv-site .site-header .hnv-menu-groups > .hnv-menu-direct { min-height:65px; } }
+
+/* Keep portrait and landscape source images inside the same square product frame.
+   Absolute positioning removes the source image's intrinsic height from grid sizing. */
+.hnv-site [data-hnv-gallery] .gallery-stage {
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-width: 0;
+  min-height: 0;
+  aspect-ratio: 1 / 1;
+  padding: 0;
+  overflow: hidden;
+}
+.hnv-site [data-hnv-gallery] .gallery-stage > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  padding: 25px;
+  object-fit: contain;
+  object-position: center;
+}
+@media (max-width: 700px) {
+  .hnv-site [data-hnv-gallery] .gallery-stage > img { padding: 20px; }
+}
+.hnv-site [data-hnv-gallery] .gallery-thumbnails > button {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  aspect-ratio: 1 / 1;
+  padding: 0;
+  overflow: hidden;
+}
+.hnv-site [data-hnv-gallery] .gallery-thumbnails > button > img {
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  padding: 6px;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Shared cart icon and live total quantity; hn-quote.js refreshes /cart.js. */
+.hnv-site .header-actions .header-quote { gap: 14px; }
+.hnv-site .header-actions .header-quote .hnv-cart-icon {
+ position: relative; display: inline-flex; align-items: center; flex-shrink: 0;
+ background: transparent; padding: 0; margin: 0; border-radius: 0;
+}
+.hnv-site .header-actions .header-quote .hnv-cart-icon > svg { display: block; width: 24px; height: 24px; }
+.hnv-site .header-actions .header-quote .hnv-cart-count {
+ position: absolute; top: -9px; right: -9px; display: inline-flex;
+ align-items: center; justify-content: center; min-width: 19px; height: 19px;
+ padding: 0 5px; margin: 0; border-radius: 999px; background: #ed3434;
+ color: #fff; font: 600 11px/1 "Be Vietnam Pro", sans-serif; white-space: nowrap;
+}
+.hnv-site .header-actions .header-quote:not(.hnq-has-items) .hnv-cart-count { display: none; }
+@media (max-width: 700px) {
+ .hnv-site .header-actions .header-quote::after { content: none; }
+ .hnv-site .header-actions .header-quote { padding: 12px; gap: 0; }
+ .hnv-site .header-actions .header-quote .header-quote-label {
+  display: inline; position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap; padding: 0; margin: -1px;
+ }
+}

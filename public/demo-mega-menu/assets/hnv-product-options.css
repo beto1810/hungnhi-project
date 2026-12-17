@@ -1,0 +1,57 @@
+.hnv-options:empty { display: none; }
+.hnv-options { margin: 24px 0; }
+.hnv-options [data-hnv-option-fields],
+.hnv-options form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+.hnv-options [data-hnv-option-fields] > div,
+.hnv-options form > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+  align-items: center;
+  gap: 20px;
+}
+.hnv-options label {
+  display: block;
+  font-weight: 600;
+  margin: 0;
+}
+.hnv-options select,
+.hnv-options input {
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fff;
+  color: #202956;
+  font: inherit;
+}
+.hnv-options dl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  margin: 16px 0;
+}
+.hnv-options dd { margin: 0; font-weight: 600; }
+.hnv-options [data-hnv-dimensions]:not(:empty),
+.hnv-options section:not([hidden]) {
+  background: #f2f5fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+.hnv-options [hidden],
+#hnv-variant-specs[hidden] { display: none !important; }
+@media (max-width: 600px) {
+  .hnv-options [data-hnv-option-fields] > div,
+  .hnv-options form > div {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+    gap: 12px;
+  }
+  .hnv-options label,
+  .hnv-options dl { font-size: 14px; }
+}
