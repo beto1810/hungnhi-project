@@ -1,0 +1,71 @@
+/* Local edition of the anniversary page. */
+.hn-about .hn-film-title h1 {
+  font-size:clamp(46px,6.5vw,102px); line-height:1.12; letter-spacing:-.052em;
+}
+.hn-film-title .hn-film-location {
+  font-size:clamp(16px,1.4vw,22px); line-height:1.6; max-width:36em; text-wrap:balance; color:white;
+}
+.hn-subnav .hn-home { letter-spacing:.1em }
+.hn-story-layout { display:grid; grid-template-columns:minmax(0, .9fr) minmax(0,1.12fr); gap:clamp(42px,6vw,92px); align-items:stretch }
+.hn-story figure { margin:0; align-self:center }
+.hn-story figure img { display:block; width:100%; height:auto; aspect-ratio:7/8; object-fit:cover; object-position:52% 50% }
+.hn-story figcaption { margin-top:10px; font-size:13px; color:#4b5d78; line-height:1.5 }
+.hn-chronology { align-self:center }
+.hn-chronology article + article { margin-top:clamp(26px,2.2vw,38px) }
+.hn-chronology time { display:flex; align-items:center; gap:13px; padding-left:5px; color:var(--accent); font-size:15px; font-weight:600; line-height:24px; letter-spacing:.14em; font-variant-numeric:tabular-nums }
+.hn-chronology time:before { content:""; width:10px; height:10px; background:var(--accent); border-radius:50%; box-shadow:0 0 0 4px white,0 0 0 5px #acc6e3 }
+.hn-about .hn-story h2:not(.hn-tag) { font-size:clamp(29px,2.6vw,45px); line-height:1.26; margin:12px 0 20px }
+.hn-chronology p { font-size:clamp(16px,1.16vw,19px); line-height:1.82; color:#42526f; margin-top:12px }
+.hn-chronology strong { font-weight:600; color:#203968 }
+.hn-work-values strong { font-size:clamp(18px,1.5vw,23px); font-weight:500 }
+.hn-work-values span { font-size:16px; line-height:1.7 }
+.hn-work-values li { padding:22px 0 }
+.hn-people .hn-team-copy { color:#dae4ff; margin-top:22px; font-size:clamp(16px,1.25vw,20px); line-height:1.85 }
+.hn-people .hn-team-photo { margin:26px 0 0; border:0; padding:0 }
+.hn-team-photo img { display:block; width:100%; height:auto }
+.hn-team-photo figcaption { margin-top:10px; color:#dae4ff; font-size:13px; font-weight:400 }
+.hn-signature { border-top:1px solid #c7d4e7; display:block; margin:36px auto 0; padding-top:30px; color:var(--navy); font-size:clamp(18px,1.6vw,23px); line-height:1.55; font-weight:600; text-wrap:balance }
+.hn-annual .hn-numbers .hn-facts { grid-template-columns:repeat(4,minmax(0,1fr)); max-width:1240px }
+.hn-annual .hn-facts strong { font-size:clamp(36px,5vw,78px) }
+@media(max-width:1100px){
+  .hn-story-layout { grid-template-columns: .85fr 1.15fr; gap:36px }
+  .hn-story figure img { aspect-ratio:4/5 }
+}
+@media(max-width:900px){
+  .hn-story-layout { grid-template-columns:1fr; gap:30px; max-width:740px }
+  .hn-story figure { order:2 }
+  .hn-story figure img { aspect-ratio:3/2 }
+  .hn-work-values span { font-size:15px }
+}
+@media(max-width:760px){
+  .hn-annual .hn-numbers .hn-facts { grid-template-columns:repeat(2,minmax(0,1fr)); gap:0; margin-top:30px }
+  .hn-annual .hn-numbers .hn-facts>div { text-align:center; display:flex; padding:20px 5px; border:0 }
+  .hn-annual .hn-numbers .hn-facts>div:nth-child(even) { border-left:1px solid #ffffff38 }
+  .hn-annual .hn-numbers .hn-facts>div:nth-child(n+3) { border-top:1px solid #ffffff38 }
+  .hn-annual .hn-numbers .hn-facts span { margin-top:6px; font-size:13px; line-height:1.5 }
+  .hn-annual .hn-facts strong { font-size:clamp(29px,8.3vw,54px) }
+  .hn-chronology p { font-size:15px; line-height:1.75 }
+  .hn-chronology time { font-size:13px }
+  .hn-about .hn-story h2:not(.hn-tag) { font-size:27px; margin:10px 0 16px }
+  .hn-work-values li { padding:18px 0 }
+  .hn-film-title .hn-film-location { font-size:15px; max-width:30em }
+  .hn-about .hn-film-title h1 { font-size:clamp(36px,10.3vw,56px) }
+  .hn-subnav .container>div { overflow-x:auto; gap:12px; scrollbar-width:none }
+  .hn-subnav button { font-size:clamp(10px,2.9vw,14px) }
+}
+@media(max-width:390px){
+  .hn-film-content { padding-inline:16px }
+  .hn-film-actions .hn-read { letter-spacing:.03em }
+  .hn-film-actions .hn-film-replay { font-size:10px; padding-inline:8px }
+  .hn-subnav .container>div { gap:6px }
+}
+@media(max-width:600px){
+  .hn-film-cover:after { background:linear-gradient(#0817388c,#0c204640 36%,#071737b8 61%,#09152df5 99%) }
+  .hn-chronology strong { display:inline-block }
+}
+@media(max-width:360px){
+  .hn-film-actions { gap:5px }
+  .hn-film-actions .hn-read { font-size:9px; gap:2px; letter-spacing:0 }
+  .hn-film-actions .hn-read svg { width:15px }
+  .hn-film-actions .hn-film-replay { font-size:10px; gap:3px; padding-inline:7px }
+}
